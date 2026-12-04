@@ -267,7 +267,7 @@
               </quote>
               : sed probabilior in aliis postea scriptis nostris reddita ratio est, cur ea
               dixerit etiam Apostolus inhonesta <!--<note xmlns="http://www.tei-c.org/ns/1.0">(I Cor. XII, 23)</note>-->
-              , propter <quote source="http://scta.info/resource/rom7_23@4-10">legem scilicet in membris repugnantem legi mentis</quote> <!--<note xmlns="http://www.tei-c.org/ns/1.0">(Rom. VII, 23)</note>-->
+              , propter <quote xml:id="aretr-l2-Qd1e418" source="http://scta.info/resource/rom7_23@4-10">legem scilicet in membris repugnantem legi mentis</quote> <!--<note xmlns="http://www.tei-c.org/ns/1.0">(Rom. VII, 23)</note>-->
               , quae de peccato accidit, non de prima nostrae institutione naturae. Hoc opus sic
               incipit: <quote xml:id="aretr-l2-Qd1e411" type="incipit">Faustus quidam fuit.</quote>
             </p>
