@@ -61,7 +61,7 @@
               sunt ad Simplicianum Ecclesiae Mediolanensis antistitem, qui beatissimo successit
               Ambrosio, de diversis quaestionibus, quarum duas ex Epistola Pauli apostoli ad
               Romanos, in primum librum contuli. Harum prior est de eo quod scriptum est, <quote xml:id="aretr-l2-Qd1e115" source="http://scta.info/resource/rom7_7@1-7">Quid ergo dicemus? Lex peccatum est? Absit;</quote>
-              usque ad illud ubi ait: <quote xml:id="aretr-l2-Qd1e114" source="http://scta.info/resource/rom7_7">Quis me liberabit de corpore mortis hujus? Gratia Dei per Jesum Christum Dominum nostrum <!--<note xmlns="http://www.tei-c.org/ns/1.0">(Rom. VII, 7-25)</note>-->
+              usque ad illud ubi ait: <quote xml:id="aretr-l2-Qd1e114" source="http://scta.info/resource/rom7_24@4-10 http://scta.info/resource/rom7_25@1-7">Quis me liberabit de corpore mortis hujus? Gratia Dei per Jesum Christum Dominum nostrum <!--<note xmlns="http://www.tei-c.org/ns/1.0">(Rom. VII, 7-25)</note>-->
               </quote>
               . In qua illa Apostoli verba, <quote xml:id="aretr-l2-Qd1e123" source="http://scta.info/resource/rom7_14@4-10">Lex spiritualis est; ego autem carnalis sum,</quote>
               etc., quibus caro contra spiritum confligere ostenditur, eo modo exposui, tanquam
@@ -87,7 +87,7 @@
               facultate solvuntur, quae sunt omnes de scriptura quae Regnorum appellatur. Harum
               prima est de eo quod scriptum est, <quote xml:id="aretr-l2-Qd1e149" source="http://scta.info/resource/Isam10_10@12-16">Et insiliit spiritus Domini in Saül <!--<note xmlns="http://www.tei-c.org/ns/1.0">(I Reg. X, 10)</note>-->
               </quote>
-              ; cum alibi dicatur, <quote xml:id="aretr-l2-Qd1e161" source="http://scta.info/resource/Isam16_14">Et spiritus Domini malus in Saül <!--<note xmlns="http://www.tei-c.org/ns/1.0">(Ibid.
+              ; cum alibi dicatur, <quote xml:id="aretr-l2-Qd1e161" source="http://scta.info/resource/Isam19_9@4-8">Et spiritus Domini malus in Saül <!--<note xmlns="http://www.tei-c.org/ns/1.0">(Ibid.
                   XVI, 14)</note>-->
               </quote>
               . Quam cum exponerem, dixi: <quote xml:id="aretr-l2-Qd1e166">Quamvis sit in cujusque potestate quid velit, non est tamen in cujusquam potestate quid possit <!--<note xmlns="http://www.tei-c.org/ns/1.0">(Lib. 2, quaest. 1)</note>-->
@@ -267,7 +267,7 @@
               </quote>
               : sed probabilior in aliis postea scriptis nostris reddita ratio est, cur ea
               dixerit etiam Apostolus inhonesta <!--<note xmlns="http://www.tei-c.org/ns/1.0">(I Cor. XII, 23)</note>-->
-              , propter legem scilicet in membris repugnantem legi mentis <!--<note xmlns="http://www.tei-c.org/ns/1.0">(Rom. VII, 23)</note>-->
+              , propter <quote source="http://scta.info/resource/rom7_23@4-10">legem scilicet in membris repugnantem legi mentis</quote> <!--<note xmlns="http://www.tei-c.org/ns/1.0">(Rom. VII, 23)</note>-->
               , quae de peccato accidit, non de prima nostrae institutione naturae. Hoc opus sic
               incipit: <quote xml:id="aretr-l2-Qd1e411" type="incipit">Faustus quidam fuit.</quote>
             </p>
@@ -803,7 +803,7 @@
             annotationes potius expositorum quorumdam ejus locorum in librum redactas <pb ed="#P" n="0644"/>
             fratrum diligentia, qui eas in frontibus codicis esse noluerunt. Adjuvant ergo
             aliquid, nisi quod ipsam Epistolam, quam legebamus quando ista dictavi, non
-            diligenter ex graeco habebamus interpretatam. Hic liber sic incipit: <quote xml:id="aretr-l2-Qd1e1083" type="incipit">Duodecim tribubus quae sunt in dispersione, salutem.</quote>
+            diligenter ex graeco habebamus interpretatam. Hic liber sic incipit: <quote xml:id="aretr-l2-Qd1e1083" type="incipit" source="http://scta.info/resource/iac1_1@9-15">Duodecim tribubus quae sunt in dispersione, salutem.</quote>
           </p>
         </div>
         <div xml:id="aretr-l2-Dd1e992">
